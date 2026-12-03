@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "base_commit": "e26eb8e2a75fc1cdfd03818b5ff80c156ada20ea",
+  "source_backup_sha256": "46ad469bcdbf00d0d1e2aef0e0ed9abd9eb7e0906af4df8d28187da5b2b1d8d7",
+  "settings": {
+    "detector": "models/sticker_color_58d2c49a/model.xml",
+    "team_directory": "models/parking_combo_align_feedback",
+    "legacy_board_directory": "models/board_print",
+    "landmark_directory": "runtime/board_landmarks",
+    "printed_numbers": "models/d54_print.npz",
+    "fire_led_model": "models/red_led.npz",
+    "glow_model": "models/red_glow.npz",
+    "empty_bays": "models/empty_bays.npz",
+    "empty_bays_lit": "models/empty_bays_lit.npz",
+    "reviewed_empty_bays": "runtime/reviewed_empty_bays.npz",
+    "ocr_python": "",
+    "ocr_models": "",
+    "mock_fire_cars": []
+  },
+  "files": [
+    {
+      "source": "board_print/A.npz",
+      "destination": "models/board_print/A.npz",
+      "group": "core",
+      "bytes": 102991,
+      "sha256": "a3b07316329f3852eabe8219918054a30238fbb123672754b8f3e951cfa5d250"
+    },
+    {
+      "source": "board_print/B.npz",
+      "destination": "models/board_print/B.npz",
+      "group": "core",
+      "bytes": 236907,
+      "sha256": "001362c965464a6d81db34a7281bc1095301eb739890db39dd36ffdb0953a114"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/roi.json",
+      "destination": "models/parking_combo_align_feedback/roi.json",
+      "group": "core",
+      "bytes": 9969,
+      "sha256": "dd11a765229504c9229f8e0f1962ef3b72d57cda049042d7d1744ceee19b9e45"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/occupancy/LICENSE",
+      "destination": "models/parking_combo_align_feedback/occupancy/LICENSE",
+      "group": "core",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/occupancy/model.bin",
+      "destination": "models/parking_combo_align_feedback/occupancy/model.bin",
+      "group": "core",
+      "bytes": 8387618,
+      "sha256": "b8710fe1420716a9b32faddca79dc85f831fd09ed777e894d312b66dc029d9bb"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/occupancy/model.xml",
+      "destination": "models/parking_combo_align_feedback/occupancy/model.xml",
+      "group": "core",
+      "bytes": 344369,
+      "sha256": "3ce7ff9377df420775f633c3bd08f708390e7e5ddae6df36cebfd83bebefce2e"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/samples/A_rectified_sample.jpg",
+      "destination": "models/parking_combo_align_feedback/samples/A_rectified_sample.jpg",
+      "group": "core",
+      "bytes": 647285,
+      "sha256": "02dd9265517fd07fcfe7eafa2bfee1032b90e10c554e0a981b636b5194a8f113"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/samples/B_rectified_sample.jpg",
+      "destination": "models/parking_combo_align_feedback/samples/B_rectified_sample.jpg",
+      "group": "core",
+      "bytes": 478052,
+      "sha256": "62d2bc50d9e04247cec5b169c429ba755f10651897f79ff8dfb78d80aa6b1c92"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/sticker/LICENSE",
+      "destination": "models/parking_combo_align_feedback/sticker/LICENSE",
+      "group": "core",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/sticker/model.bin",
+      "destination": "models/parking_combo_align_feedback/sticker/model.bin",
+      "group": "core",
+      "bytes": 8405538,
+      "sha256": "6697b29ba781d9572e099eb49eb6451eebdfb219a6ec8819716943ba2661d16f"
+    },
+    {
+      "source": "models/parking_combo_align_feedback/sticker/model.xml",
+      "destination": "models/parking_combo_align_feedback/sticker/model.xml",
+      "group": "core",
+      "bytes": 344911,
+      "sha256": "d5357cd99319dbf5d5074822534d78a3667cfc1811be9d39cd634a1b0a94eebb"
+    },
+    {
+      "source": "models/sticker_color_58d2c49a/LICENSE",
+      "destination": "models/sticker_color_58d2c49a/LICENSE",
+      "group": "core",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "source": "models/sticker_color_58d2c49a/model.bin",
+      "destination": "models/sticker_color_58d2c49a/model.bin",
+      "group": "core",
+      "bytes": 17854336,
+      "sha256": "45ba73c3498bd5a826dc8a70a44efc5402958357fb2ef5205a163acb6f4b8ac7"
+    },
+    {
+      "source": "models/sticker_color_58d2c49a/model.xml",
+      "destination": "models/sticker_color_58d2c49a/model.xml",
+      "group": "core",
+      "bytes": 454769,
+      "sha256": "86bb8d6ee1bac7156a8c856122b29c5aa648056b66c28e6fd1958f0f9e9a6cd5"
+    },
+    {
+      "source": "ocr_models/craft_mlt_25k.pth",
+      "destination": "ocr_models/craft_mlt_25k.pth",
+      "group": "ocr",
+      "bytes": 83152330,
+      "sha256": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17"
+    },
+    {
+      "source": "ocr_models/korean_g2.pth",
+      "destination": "ocr_models/korean_g2.pth",
+      "group": "ocr",
+      "bytes": 16081533,
+      "sha256": "ecdead53c909748aad74bc2f2beeab3e3ad751134db6335e97ea19f879ca407e"
+    },
+    {
+      "source": "runtime/reviewed_empty_bays.npz",
+      "destination": "runtime/reviewed_empty_bays.npz",
+      "group": "calibration",
+      "bytes": 17490,
+      "sha256": "a6ac8191a339fc649d97085fefb276503d52c9aea91cd0eb86269f437da4ab5e"
+    },
+    {
+      "source": "runtime/board_landmarks/A.npz",
+      "destination": "runtime/board_landmarks/A.npz",
+      "group": "calibration",
+      "bytes": 17734,
+      "sha256": "f22cc99dc0eea4c43fa805cd30459b1121ca7dd643e99181c816c8f4421f91c4"
+    },
+    {
+      "source": "runtime/board_landmarks/B.npz",
+      "destination": "runtime/board_landmarks/B.npz",
+      "group": "calibration",
+      "bytes": 15303,
+      "sha256": "b29ca29f498cd5067712fdaeec96c273aff2544793a6cd93b2f84d2ab277b7ff"
+    },
+    {
+      "source": "runtime/board_landmarks/start-view-1.npz",
+      "destination": "runtime/board_landmarks/start-view-1.npz",
+      "group": "calibration",
+      "bytes": 6461,
+      "sha256": "0740fa7e06b0e18abc72a1c1c04f9fbbf1d63cbbc24c2b2059a2b50a8c55afad"
+    },
+    {
+      "source": "runtime/board_landmarks/start-view-2.npz",
+      "destination": "runtime/board_landmarks/start-view-2.npz",
+      "group": "calibration",
+      "bytes": 8596,
+      "sha256": "0dad49880741ed57c31bafb61c9e2539293fc5a02051eeebeb5657ba9458302d"
+    },
+    {
+      "source": "v53_models/d54_print.npz",
+      "destination": "models/d54_print.npz",
+      "group": "core",
+      "bytes": 80451,
+      "sha256": "71ce92f6720a0605455027f06a3bbcdcac42a5b25cd504399122b70742d95550"
+    },
+    {
+      "source": "v53_models/empty_bays.npz",
+      "destination": "models/empty_bays.npz",
+      "group": "core",
+      "bytes": 490618,
+      "sha256": "99f5c289987bef12745b3ff6800f179ceca74a901ce15d19ea29efd58d5df576"
+    },
+    {
+      "source": "v53_models/empty_bays_lit.npz",
+      "destination": "models/empty_bays_lit.npz",
+      "group": "core",
+      "bytes": 377003,
+      "sha256": "6ca0af1e55e8ff4fe413cb4f41803783aabe05988e9a5aa5d6cf714e362ceed0"
+    },
+    {
+      "source": "v53_models/red_glow.npz",
+      "destination": "models/red_glow.npz",
+      "group": "core",
+      "bytes": 481747,
+      "sha256": "5b7715459342a354b7d4c6bc2853deacb87e00cadd2067822548ef68269ac06a"
+    },
+    {
+      "source": "v53_models/red_led.npz",
+      "destination": "models/red_led.npz",
+      "group": "core",
+      "bytes": 1424,
+      "sha256": "77804431f415bd4ceddd920aae5bf714db54fac64e7f390bc53aeab4907d46f1"
+    }
+  ],
+  "distribution": {
+    "url": "https://github.com/intel7-smart-parking-ai/smart-parking-ai/releases/download/v53-runtime-20261203/PARKON-V53-runtime-assets.zip",
+    "bytes": 127345047,
+    "sha256": "2acfb5298892e5359f694f60e7e6ce19fd94f6489ac12ec0d364c2ba5689babb"
+  }
+}

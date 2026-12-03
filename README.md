@@ -1,5 +1,7 @@
 # AI 스마트 주차장 통합관제 시스템
 
+> **V53 재현·포트폴리오 보관:** [실행 자료 다운로드와 복원 안내](backend/app/camera/v53/REPRODUCE.md). 모델·도면·선택 OCR은 같은 저장소의 GitHub Release에서 받을 수 있습니다.
+
 > **2026-11-04 통합 구현 / 11-05 Docker 검증 완료:** 김채린 담당 기능 점검·단일 API·SQLite·Docker 실행 방법은 [구현 확인 및 실행 안내](docs/CHAERIN_IMPLEMENTATION_AUDIT.md)를 참고하세요. 최종 사용자 웹은 포트 80, 관리자는 `/admin/`입니다. 이미지 빌드·3서비스 healthy·nginx·인증·HTTP 연결·재시작 데이터 보존 및 Linux 컨테이너 테스트 350개 통과를 확인했습니다.
 
 > **2026-11-02 로컬 통합 작업:** 기존 health를 보존하고 조회 목업 API 3개를 추가했습니다.

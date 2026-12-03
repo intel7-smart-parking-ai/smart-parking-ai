@@ -1,0 +1,15 @@
+{
+  "detector": "models/sticker_color_58d2c49a/model.xml",
+  "team_directory": "models/parking_combo_align_feedback",
+  "legacy_board_directory": "models/board_print",
+  "landmark_directory": "runtime/board_landmarks",
+  "printed_numbers": "models/d54_print.npz",
+  "fire_led_model": "models/red_led.npz",
+  "glow_model": "models/red_glow.npz",
+  "empty_bays": "models/empty_bays.npz",
+  "empty_bays_lit": "models/empty_bays_lit.npz",
+  "reviewed_empty_bays": "runtime/reviewed_empty_bays.npz",
+  "ocr_python": "",
+  "ocr_models": "",
+  "mock_fire_cars": []
+}
